@@ -1,0 +1,17 @@
+﻿firmware/config.h
+config.h
+*.env
+.env
+build/
+.pio/
+*.bin
+*.elf
+*.hex
+*.map
+*.o
+*.d
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
